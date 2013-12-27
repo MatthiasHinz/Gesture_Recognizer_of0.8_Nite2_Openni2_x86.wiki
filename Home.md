@@ -1,0 +1,1 @@
+Welcome to the Gesture_Recognizer_of0.8_Nite2_Openni2_x86 wiki!
