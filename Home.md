@@ -12,23 +12,22 @@ Run the exe-file with your Kinect connected
 To Initialize hands, wave your right hand first, than wave your left hand than. If your hands get lost, put them down and wait for 15 seconds or so. Than repeat the procedure.
 
 ### Gestures and functionality
-1) grab with left hand (grab gesture) --> left mouse down
 
-2) release left hand (release gesture) --> left mouse up
 
-3) click with any hand (push your hand/arm/fingertips forward) --> +-key
+1. grab with left hand (grab gesture) --> left mouse down
+2. release left hand (release gesture) --> left mouse up
+3. click with any hand (push your hand/arm/fingertips forward) --> +-key
+4. grab with left hand and click with the other hand --> -key
 
-4) grab with left hand and click with the other hand --> -key
+--> <b>How to pan:</b> grab with your left hand, then pan with your right hand whereas your left hand stays still<br>
+--> <b>How to zoom in:</b> "click" with one of your hands <br>
+--> <b>How to zoom out:</b> "click" with your right hand while holding the grab position with your left hand
 
---> How to pan: grab with your left hand, then pan with your right hand whereas your left hand stays still
---> How to zoom in: "click" with one of your hands
---> How to zoom out: "click" with your right hand while holding the grab position with your left hand
-
-Shortcuts (for testing, use right hand)
-Draw an S --> strg-s
+Shortcuts (for testing, use right hand): <br>
+Draw an S --> strg-s <br>
 Draw an X --> strg-q
 
-Further gestures (without a function)
+Further gestures (without a function): <br>
 Draw an A
 
 ## Source setup
