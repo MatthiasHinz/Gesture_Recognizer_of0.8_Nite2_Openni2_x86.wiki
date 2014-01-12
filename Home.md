@@ -13,9 +13,12 @@ To Initialize hands, wave your right hand first, than wave your left hand than. 
 
 ### Gestures and functionality
 1) grab with left hand (grab gesture) --> left mouse down
+
 2) release left hand (release gesture) --> left mouse up
+
 3) click with any hand (push your hand/arm/fingertips forward) --> +-key
-3) grab with left hand and click with the other hand --> -key
+
+4) grab with left hand and click with the other hand --> -key
 
 --> How to pan: grab with your left hand, then pan with your right hand whereas your left hand stays still
 --> How to zoom in: "click" with one of your hands
