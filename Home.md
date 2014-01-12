@@ -7,6 +7,7 @@ https://docs.google.com/uc?id=0B4wzNBjPPPQcNWJjQWdqbFo5cmc&export=download
 
 ##  How to run
 Run the GRT_Predict.exe -file with your Kinect connected
+
 If you use Microsoft Kinect for windows, you will have to install an additional driver (SDK):
 http://www.microsoft.com/en-us/kinectforwindowsdev/Downloads.aspx
 
