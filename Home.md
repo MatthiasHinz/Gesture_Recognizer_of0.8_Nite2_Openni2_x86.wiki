@@ -1,16 +1,17 @@
 Welcome to the IGI Gesture Recognizer wiki!
 
-# Releases
+## Releases
 Download the latest release from here:
 https://docs.google.com/uc?id=0B4wzNBjPPPQcNWJjQWdqbFo5cmc&export=download
 
 
-# How to run
+##  How to run
 Run the exe-file with your Kinect connected
 
 
 To Initialize hands, wave your right hand first, than wave your left hand than. If your hands get lost, put them down and wait for 15 seconds or so. Than repeat the procedure.
 
+### Gestures and functionality
 1) grab with left hand (grab gesture) --> left mouse down
 2) release left hand (release gesture) --> left mouse up
 3) click with any hand (push your hand/arm/fingertips forward) --> +-key
@@ -20,7 +21,14 @@ To Initialize hands, wave your right hand first, than wave your left hand than. 
 --> How to zoom in: "click" with one of your hands
 --> How to zoom out: "click" with your right hand while holding the grab position with your left hand
 
-# Source setup
+Shortcuts (for testing, use right hand)
+Draw an S --> strg-s
+Draw an X --> strg-q
+
+Further gestures (without a function)
+Draw an A
+
+## Source setup
 
 1. Clone this repository on your desktop
 `clone https://github.com/MatthiasHinz/Gesture_Recognizer_of0.8_Nite2_Openni2_x86.git`
