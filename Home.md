@@ -38,7 +38,7 @@ Draw an A
 `clone https://github.com/MatthiasHinz/Gesture_Recognizer_of0.8_Nite2_Openni2_x86.git`
 
 2. Download & Install Openni 2 and Nite 2, both in x86-version.
-* http://www.openni.org/openni-sdk/
-* http://www.openni.org/files/nite/
+  * http://www.openni.org/openni-sdk/
+  * http://www.openni.org/files/nite/
 
 3. Build with Visual Studio 2012. Run with Kinect. It should work immediately
