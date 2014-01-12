@@ -6,8 +6,9 @@ https://docs.google.com/uc?id=0B4wzNBjPPPQcNWJjQWdqbFo5cmc&export=download
 
 
 ##  How to run
-Run the exe-file with your Kinect connected
-
+Run the GRT_Predict.exe -file with your Kinect connected
+If you use Microsoft Kinect for windows, you will have to install an additional driver (SDK):
+http://www.microsoft.com/en-us/kinectforwindowsdev/Downloads.aspx
 
 To Initialize hands, wave your right hand first, than wave your left hand than. If your hands get lost, put them down and wait for 15 seconds or so. Than repeat the procedure.
 
