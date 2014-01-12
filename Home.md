@@ -1,1 +1,5 @@
-Welcome to the Gesture_Recognizer_of0.8_Nite2_Openni2_x86 wiki!
+Welcome to the IGI Gesture Recognizer wiki!
+
+
+Download the latest release here:
+https://docs.google.com/uc?id=0B4wzNBjPPPQcNWJjQWdqbFo5cmc&export=download
