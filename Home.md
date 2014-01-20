@@ -3,11 +3,11 @@ Welcome to the IGI Gesture Recognizer wiki!
 ## Releases
 Download the latest release from here:
 
-Version 0.3 Pan + Zoom, signals for lost&found hands
+Version 0.3 pan + zoom, signals for lost & found hands <br>
 https://docs.google.com/uc?id=0B4wzNBjPPPQcaGFxOVZrRjZKMkE&export=download
 
 Old releases:
-Version 0.2 with test gestures <br>
+Version 0.2 with test gestures (DTW algorithm)<br>
 https://docs.google.com/uc?id=0B4wzNBjPPPQcNWJjQWdqbFo5cmc&export=download
 
 
@@ -30,6 +30,12 @@ To Initialize hands, wave your right hand first, than wave your left hand than. 
 --> <b>How to pan:</b> grab with your left hand, then pan with your right hand whereas your left hand stays still<br>
 --> <b>How to zoom in:</b> "click" with one of your hands <br>
 --> <b>How to zoom out:</b> "click" with your right hand while holding the grab position with your left hand
+
+**Shortcuts for lost and found hands:**
+ctrl + shift + F1: found right hand <br>
+ctrl + shift + , (comma): lost right hand <br>
+ctrl + shift + l is now: lost left hand <br>
+ctrl + shift + k is now: found left hand <br>
 
 _Shortcuts for testing (**version 0.2 only**, use right hand): <br>_
 _Draw an S --> strg-s <br>_
