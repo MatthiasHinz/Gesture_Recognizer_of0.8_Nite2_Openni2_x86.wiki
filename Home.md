@@ -25,12 +25,10 @@ To Initialize hands, wave your right hand first, than wave your left hand than. 
 --> <b>How to zoom in:</b> "click" with one of your hands <br>
 --> <b>How to zoom out:</b> "click" with your right hand while holding the grab position with your left hand
 
-Shortcuts (for testing, use right hand): <br>
-Draw an S --> strg-s <br>
-Draw an X --> strg-q
-
-Further gestures (without a function): <br>
-Draw an A
+(_Shortcuts for testing (version 0.2 only use right hand): <br>_
+_Draw an S --> strg-s <br>_
+_Draw an X --> strg-q <br>_
+_Draw an A (without a function) <br>_)
 
 ## Source setup
 
