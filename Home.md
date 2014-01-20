@@ -32,10 +32,10 @@ To Initialize hands, wave your right hand first, than wave your left hand than. 
 --> <b>How to zoom out:</b> "click" with your right hand while holding the grab position with your left hand
 
 **Shortcuts for lost and found hands:** <br>
-ctrl + shift + F1: found right hand <br>
-ctrl + shift + , (comma): lost right hand <br>
-ctrl + shift + l is now: lost left hand <br>
-ctrl + shift + k is now: found left hand <br>
+  ctrl + shift + F1: found right hand <br>
+  ctrl + shift + , (comma): lost right hand <br>
+  ctrl + shift + l is now: lost left hand <br>
+  ctrl + shift + k is now: found left hand <br>
 
 _Shortcuts for testing (**version 0.2 only**, use right hand): <br>_
 _Draw an S --> strg-s <br>_
