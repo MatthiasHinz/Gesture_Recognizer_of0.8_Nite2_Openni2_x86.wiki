@@ -3,13 +3,13 @@ Welcome to the IGI Gesture Recognizer wiki!
 ## Releases
 Download the latest release from here:
 
-Version 0.4<br>
+**Version 0.4**<br>
 https://docs.google.com/uc?id=0B4wzNBjPPPQcSG0wbnRZVlZDa3M&export=download
 * Improved hand recognition supported by full body tracker
 * New postures for zoom in and zoom out
 * Escape, Tab and Back Tab postures
 
-Old releases:<br>
+**Old releases:**<br>
 Version 0.3 pan + zoom, signals for lost & found hands <br>
 https://docs.google.com/uc?id=0B4wzNBjPPPQcaGFxOVZrRjZKMkE&export=download
 * Zoom in/out with clicking gesture resp. grabbing + clicking
