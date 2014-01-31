@@ -24,10 +24,12 @@ Download and unzip the latest release, run the GRT_Predict.exe -file with your K
 If you use Microsoft Kinect for windows, you will have to install an additional driver (SDK):
 http://www.microsoft.com/en-us/kinectforwindowsdev/Downloads.aspx
 
-To Initialize hands, wave your right hand first, than wave your left hand than. If your hands get lost, put them down and wait for 15 seconds or so. Than repeat the procedure.
+
+To Initialize hands, wave your right hand first, then wave your left hand. The hands might also get initialized automatically, when the body tracker is recognizing you.
+
+If your hands are not recognized properly, put them down and wait for 15 seconds or so. You may also leave the area observed by the Kinect. Then repeat the procedure. You may also adjust the orientation of the Kinect and try the application in different surroundings and under different light conditions. The users distance to the Kinect should be at least 1.5 - 2 meter.
 
 ### Gestures, Poses and functionality
-
 1. grab with left hand (grab gesture) --> left mouse pressed
 2. release left hand (release gesture) --> left mouse release
 3. click with any hand (push your hand/arm/fingertips forward) --> simple mouse click (left mouse button)
