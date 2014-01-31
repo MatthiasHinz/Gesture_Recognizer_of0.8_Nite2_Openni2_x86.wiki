@@ -19,7 +19,7 @@ https://docs.google.com/uc?id=0B4wzNBjPPPQcNWJjQWdqbFo5cmc&export=download
 
 
 ##  How to run
-Download and unzip the latest release, run the file GRT_Predict.exe while your Kinect is connected. Note that this program will only run on Windows-operating systems. The binaries are compiled for 32-bit compatible machines.
+Download and unzip the latest release, run the file GRT_Predict.exe while your Kinect is connected. Note that this program will only run on Windows operating systems. The binaries are compiled for 32-bit compatible machines.
 
 If you use Microsoft Kinect for windows, you will have to install an additional driver (SDK):
 http://www.microsoft.com/en-us/kinectforwindowsdev/Downloads.aspx
