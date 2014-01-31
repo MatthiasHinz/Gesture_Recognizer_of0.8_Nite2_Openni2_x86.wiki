@@ -54,7 +54,6 @@ _Draw an X --> strg-q <br>_
 _Draw an A (without a function) <br>_
 
 ## Source setup
-Requires Microsoft Visual Studio 2012 or anything compatible.
 
 1. Clone this repository on your desktop
 `clone https://github.com/MatthiasHinz/Gesture_Recognizer_of0.8_Nite2_Openni2_x86.git`
