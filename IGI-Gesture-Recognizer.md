@@ -1,8 +1,9 @@
 Welcome to the IGI Gesture Recognizer wiki!
 
-1. [Releases] (#wiki-eleases)
+1. [Releases] (#wiki-releases)
 2. [How to run] (#wiki-how-to-run)
 3. [Source setup] (#wiki-source-setup)
+3. [Architecture] (#wiki-architecture)
 
 ## Releases
 Download the latest release from here:
