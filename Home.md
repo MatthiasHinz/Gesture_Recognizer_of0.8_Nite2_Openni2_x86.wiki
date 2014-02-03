@@ -63,3 +63,7 @@ _Draw an A (without a function) <br>_
   * http://www.openni.org/files/nite/
 
 3. Build with Visual Studio 2012. Run with Kinect. It should work immediately
+
+
+# Architecture
+
