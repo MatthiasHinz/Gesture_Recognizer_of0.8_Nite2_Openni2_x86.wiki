@@ -65,5 +65,6 @@ _Draw an A (without a function) <br>_
 3. Build with Visual Studio 2012. Run with Kinect. It should work immediately
 
 
-# Architecture
+## Architecture
 
+![Component diagram](https://raw.github.com/MatthiasHinz/Gesture_Recognizer_of0.8_Nite2_Openni2_x86/master/Gesture_recognizer_components.png)
