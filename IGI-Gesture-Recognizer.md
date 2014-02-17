@@ -76,7 +76,7 @@ _Draw an A (without a function) <br>_
 ![Component diagram](https://raw.github.com/MatthiasHinz/Gesture_Recognizer_of0.8_Nite2_Openni2_x86/master/Gesture_recognizer_components.png)
 
 ## References and resources
-This projects is based on the following libraries and toolkits as key elements:
+This projects is primary based on the following libraries and toolkits:
 
 **OpenNI SDK** 
 * http://www.openni.org/ 
@@ -94,6 +94,6 @@ This projects is based on the following libraries and toolkits as key elements:
 * Tutorials: http://www.nickgillian.com/wiki/pmwiki.php/GRT/Tutorials
 
 **OpenFrameworks Toolkit**
-http://www.openframeworks.cc/
+* http://www.openframeworks.cc/
 
 
