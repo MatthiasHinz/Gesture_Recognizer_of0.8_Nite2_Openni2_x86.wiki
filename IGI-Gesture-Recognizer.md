@@ -3,7 +3,8 @@ Welcome to the IGI Gesture Recognizer wiki!
 1. [Releases] (#wiki-releases)
 2. [How to run] (#wiki-how-to-run)
 3. [Source setup] (#wiki-source-setup)
-3. [Architecture] (#wiki-architecture)
+4. [Architecture] (#wiki-architecture)
+5. [References and resources] (#wiki-references-and-resources)
 
 ## Releases
 Download the latest release from here:
@@ -73,3 +74,26 @@ _Draw an A (without a function) <br>_
 ## Architecture
 
 ![Component diagram](https://raw.github.com/MatthiasHinz/Gesture_Recognizer_of0.8_Nite2_Openni2_x86/master/Gesture_recognizer_components.png)
+
+## References and resources
+This projects is based on the following libraries and toolkits as key elements:
+
+**OpenNI SDK** 
+* http://www.openni.org/ 
+* http://www.openni.org/academic/
+
+**PrimeSense NiTE library**
+* http://www.openni.org/files/nite/
+
+**PrimeSense Grab Detector**
+* http://www.openni.org/files/grab-detector/
+
+**Gesture Recognition Toolkit (GRT) from Nick Gillian**
+* Website: http://www.nickgillian.com/
+* Publications: http://www.nickgillian.com/publications/
+* Tutorials: http://www.nickgillian.com/wiki/pmwiki.php/GRT/Tutorials
+
+**OpenFrameworks Toolkit**
+http://www.openframeworks.cc/
+
+
