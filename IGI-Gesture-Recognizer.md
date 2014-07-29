@@ -1,5 +1,7 @@
 Welcome to the IGI Gesture Recognizer wiki!
 
+This gesture recognizer was developed for the course "Interacting with Geograpich information" in winter term 2013 / 14 for Master Geoinformatics students. It is one major contribution to a study project set out to build a multimodal GIS. Project outcome were two distinct browser-based map applications that interface with gesture- and with voice controlls.
+
 1. [Releases] (#wiki-releases)
 2. [How to run] (#wiki-how-to-run)
 3. [Source setup] (#wiki-source-setup)
