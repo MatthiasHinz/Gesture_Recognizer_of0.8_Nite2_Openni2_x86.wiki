@@ -7,7 +7,7 @@ Welcome to the IGI Gesture Recognizer wiki!
 5. [References and resources] (#wiki-references-and-resources)
 
 ## Releases
-Download the latest release from here:
+Download win32 binaries for the latest releases from here:
 
 **Version 0.4**<br>
 https://docs.google.com/uc?id=0B4wzNBjPPPQcSG0wbnRZVlZDa3M&export=download
