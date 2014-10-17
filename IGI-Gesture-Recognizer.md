@@ -1,17 +1,18 @@
 Welcome to the IGI Gesture Recognizer wiki!
 
-This gesture recognizer was developed for the course "Interacting with Geograpich information" in winter term 2013 / 14 for Master Geoinformatics students. It is one major contribution to a study project set out to build a multimodal GIS. Project outcome were two distinct browser-based map applications that interface with gesture- and with voice controlls.
+This gesture recognizer was developed for the master-level course "Interacting with Geograpic information" in Winter Term 2013/14 at Institute for Geoinformatics (ifgi) / University of Muenster. It is a major contribution to a study project that was set out to build a multimodal GIS. The overall Project outcomes were two distinct browser-based map applications that interface with integrated gesture- and with voice controls.
 
 1. [Releases] (#wiki-releases)
 2. [How to run] (#wiki-how-to-run)
 3. [Source setup] (#wiki-source-setup)
 4. [Architecture] (#wiki-architecture)
+5. [Final Report] (#wiki-final-report)
 5. [References and resources] (#wiki-references-and-resources)
 
 ## Releases
 Download win32 binaries for the latest releases from here:
 
-**Version 0.4**<br>
+**Version 0.4 (Final project release)**<br>
 https://docs.google.com/uc?id=0B4wzNBjPPPQcSG0wbnRZVlZDa3M&export=download
 * Improved hand recognition supported by full body tracker
 * New postures for zoom in and zoom out
@@ -76,6 +77,12 @@ _Draw an A (without a function) <br>_
 ## Architecture
 
 ![Component diagram](https://raw.github.com/MatthiasHinz/Gesture_Recognizer_of0.8_Nite2_Openni2_x86/master/Gesture_recognizer_components.png)
+
+## Final report
+
+Students of the related master-level course were assigned to document their work. The final report written by Matthias Hinz, the creator of this work, is available here:
+
+* [Final project report by Matthias Hinz (PDF-Document, Fep 2014)](https://github.com/MatthiasHinz/Gesture_Recognizer_of0.8_Nite2_Openni2_x86/blob/master/Hinz_final%20report_IWGI_Feb2014.pdf?raw=true)
 
 ## References and resources
 This projects is primary based on the following libraries and toolkits:
