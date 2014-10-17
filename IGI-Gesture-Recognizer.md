@@ -6,6 +6,7 @@ This gesture recognizer was developed for the master-level course "Interacting w
 2. [How to run] (#wiki-how-to-run)
 3. [Source setup] (#wiki-source-setup)
 4. [Architecture] (#wiki-architecture)
+4. [Training app] (#wiki-training-app)
 5. [Final Report] (#wiki-final-report)
 5. [References and resources] (#wiki-references-and-resources)
 
@@ -104,5 +105,4 @@ This projects is primary based on the following libraries and toolkits:
 
 **OpenFrameworks Toolkit**
 * http://www.openframeworks.cc/
-
 
