@@ -1,6 +1,6 @@
 Welcome to the IGI Gesture Recognizer wiki!
 
-This gesture recognizer was developed for the master-level course "Interacting with Geograpic information" in Winter Term 2013/14 at Institute for Geoinformatics (ifgi) / University of Muenster. It is a major contribution to a study project that was set out to build a multimodal GIS. The overall Project outcomes were two distinct browser-based map applications that interface with integrated gesture- and with voice controls.
+This gesture recognizer was developed for the master-level course "Interacting with Geographic information" in Winter Term 2013/14 at Institute for Geoinformatics (ifgi) / University of Muenster. It is a contribution to a study project that was set out to build a multimodal GIS. The project outcomes were two distinct browser-based map applications that interface with integrated gesture- and with voice controls.
 
 1. [Releases] (#wiki-releases)
 2. [How to run] (#wiki-how-to-run)
@@ -34,18 +34,18 @@ If you use Microsoft Kinect for windows, you will have to install an additional 
 http://www.microsoft.com/en-us/kinectforwindowsdev/Downloads.aspx
 
 
-To Initialize hands, wave your right hand first, then wave your left hand. The hands might also get initialized automatically, when the body tracker is recognizing you.
+To Initialize hands, wave your right hand first, then wave your left hand. The hands might also get initialized automatically when the body tracker is recognizing you.
 
 If your hands are not recognized properly, put them down and wait for 15 seconds or so. You may also leave the area observed by the Kinect. Then repeat the procedure. You may also adjust the orientation of the Kinect and try the application in different surroundings and under different light conditions. The users distance to the Kinect should be at least 1.5 - 2 meter.
 
-### Gestures, Poses and Functionality
+### Gestures, Poses, and Functionality
 1. grab with left hand (grab gesture) --> left mouse pressed
 2. release left hand (release gesture) --> left mouse release
 3. click with any hand (push your hand/arm/fingertips forward) --> simple mouse click (left mouse button)
 4. grab with left hand and click with the other hand --> double click (left mouse button)
 5. Cross your arms --> Triggers Escape-key
-6. Put both hand to your right --> Triggers a tab
-7. Put both hand to your left --> Triggers a back tab
+6. Put both hands to your right --> Triggers a tab
+7. Put both hands to your left --> Triggers a back tab
 
 <b>How to pan:</b> grab with your left hand, then pan with your right hand whereas your left hand stays still<br>
 <b>How to zoom in:</b> Hold both hands upon your head<br>
@@ -67,7 +67,7 @@ _Draw an A (without a function) <br>_
 1. Clone this repository on your desktop
 `clone https://github.com/MatthiasHinz/Gesture_Recognizer_of0.8_Nite2_Openni2_x86.git`
 
-2. Download & Install Openni 2 and Nite 2, both in x86-version.
+2. Download & Install OpenNi 2 and Nite 2, both in x86-version.
   * http://www.openni.org/openni-sdk/
   * http://www.openni.org/files/nite/
 
@@ -85,7 +85,7 @@ Students of the related master-level course were assigned to document their work
 * [Final project report by Matthias Hinz (PDF-Document, Fep 2014)](https://github.com/MatthiasHinz/Gesture_Recognizer_of0.8_Nite2_Openni2_x86/blob/master/Hinz_final%20report_IWGI_Feb2014.pdf?raw=true)
 
 ## References and resources
-This projects is primary based on the following libraries and toolkits:
+This project is based on the following libraries and toolkits:
 
 **OpenNI SDK** 
 * http://www.openni.org/ 
